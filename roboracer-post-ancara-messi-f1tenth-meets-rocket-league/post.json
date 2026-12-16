@@ -1,0 +1,177 @@
+{
+  "format": "roboracer-post/1",
+  "created": "2026-12-16T20:55:13.338Z",
+  "post": {
+    "slug": "ancara-messi-f1tenth-meets-rocket-league",
+    "label": "Guest post",
+    "title": "AnCARa Messi: F1Tenth Meets Rocket League",
+    "date": "2026-12-16",
+    "date_display": "Dec 16, 2026",
+    "author": {
+      "name": "Aniruddah Manikandan",
+      "url": "https://github.com/SLATG",
+      "role": "Team Lead",
+      "affiliation": "University of Pennsylvania"
+    },
+    "cover": {
+      "src": "/media/news/news-ancara-messi-f1tenth-meets-rocket-league-cover.jpg",
+      "width": 1600,
+      "height": 1200,
+      "alt": "Our F1TENTH car modified with the RealSense camera placed on top of the LiDAR pitched down at 19 degrees to track the tennis ball that is guided by the passive V-shaped claw",
+      "caption": "Our F1TENTH car modified with its SOCCER1TENTH gear!"
+    },
+    "body": "posts/ancara-messi-f1tenth-meets-rocket-league.md",
+    "facts": [
+      {
+        "label": "Project Repo",
+        "value": "https://github.com/RoboRacer-Class/ese-6150-final-project-group-7",
+        "href": "https://github.com/RoboRacer-Class/ese-6150-final-project-group-7"
+      }
+    ],
+    "credit": "Aniruddah \"SLATG\" Manikandan",
+    "media": {
+      "/media/news/news-ancara-messi-f1tenth-meets-rocket-league-1.jpg": {
+        "kind": "image",
+        "width": 720,
+        "height": 405
+      },
+      "youtube:7QcmhOvxNqg": {
+        "kind": "youtube",
+        "video_id": "7QcmhOvxNqg",
+        "url": "https://www.youtube.com/watch?v=7QcmhOvxNqg",
+        "width": 1280,
+        "height": 720,
+        "poster": "https://i.ytimg.com/vi/7QcmhOvxNqg/maxresdefault.jpg"
+      },
+      "/media/news/news-ancara-messi-f1tenth-meets-rocket-league-2.jpg": {
+        "kind": "image",
+        "width": 1600,
+        "height": 552
+      },
+      "/media/news/news-ancara-messi-f1tenth-meets-rocket-league-3.jpg": {
+        "kind": "image",
+        "width": 1354,
+        "height": 526
+      },
+      "/media/news/news-ancara-messi-f1tenth-meets-rocket-league-4.jpg": {
+        "kind": "image",
+        "width": 720,
+        "height": 405
+      },
+      "/media/news/news-ancara-messi-f1tenth-meets-rocket-league-5.jpg": {
+        "kind": "image",
+        "width": 720,
+        "height": 405
+      },
+      "/media/news/news-ancara-messi-f1tenth-meets-rocket-league-6.jpg": {
+        "kind": "image",
+        "width": 448,
+        "height": 448
+      },
+      "/media/news/news-ancara-messi-f1tenth-meets-rocket-league-7.jpg": {
+        "kind": "image",
+        "width": 448,
+        "height": 448
+      },
+      "/media/news/news-ancara-messi-f1tenth-meets-rocket-league-8.jpg": {
+        "kind": "image",
+        "width": 969,
+        "height": 360
+      },
+      "youtube:BAKBhK9RCoQ": {
+        "kind": "youtube",
+        "video_id": "BAKBhK9RCoQ",
+        "url": "https://www.youtube.com/watch?v=BAKBhK9RCoQ",
+        "width": 1280,
+        "height": 720,
+        "poster": "https://i.ytimg.com/vi/BAKBhK9RCoQ/maxresdefault.jpg"
+      },
+      "youtube:0XGzXq4k7kc": {
+        "kind": "youtube",
+        "video_id": "0XGzXq4k7kc",
+        "url": "https://www.youtube.com/watch?v=0XGzXq4k7kc",
+        "width": 1280,
+        "height": 720,
+        "poster": "https://i.ytimg.com/vi/0XGzXq4k7kc/maxresdefault.jpg"
+      },
+      "youtube:K7ylwMki3mw": {
+        "kind": "youtube",
+        "video_id": "K7ylwMki3mw",
+        "url": "https://www.youtube.com/watch?v=K7ylwMki3mw",
+        "width": 1280,
+        "height": 720,
+        "poster": "https://i.ytimg.com/vi/K7ylwMki3mw/maxresdefault.jpg"
+      }
+    }
+  },
+  "excerpt": "F1TENTH controllers only care about one thing - go around a track really, really fast. We thought that sounded too easy. So, we gave it a ball.",
+  "files": [
+    {
+      "name": "news-ancara-messi-f1tenth-meets-rocket-league-cover.jpg",
+      "bytes": 405607,
+      "width": 1600,
+      "height": 1200,
+      "type": "image/jpeg"
+    },
+    {
+      "name": "news-ancara-messi-f1tenth-meets-rocket-league-1.jpg",
+      "bytes": 80537,
+      "width": 720,
+      "height": 405,
+      "type": "image/jpeg"
+    },
+    {
+      "name": "news-ancara-messi-f1tenth-meets-rocket-league-2.jpg",
+      "bytes": 219340,
+      "width": 1600,
+      "height": 552,
+      "type": "image/jpeg"
+    },
+    {
+      "name": "news-ancara-messi-f1tenth-meets-rocket-league-3.jpg",
+      "bytes": 159503,
+      "width": 1354,
+      "height": 526,
+      "type": "image/jpeg"
+    },
+    {
+      "name": "news-ancara-messi-f1tenth-meets-rocket-league-4.jpg",
+      "bytes": 66957,
+      "width": 720,
+      "height": 405,
+      "type": "image/jpeg"
+    },
+    {
+      "name": "news-ancara-messi-f1tenth-meets-rocket-league-5.jpg",
+      "bytes": 70457,
+      "width": 720,
+      "height": 405,
+      "type": "image/jpeg"
+    },
+    {
+      "name": "news-ancara-messi-f1tenth-meets-rocket-league-6.jpg",
+      "bytes": 27494,
+      "width": 448,
+      "height": 448,
+      "type": "image/jpeg"
+    },
+    {
+      "name": "news-ancara-messi-f1tenth-meets-rocket-league-7.jpg",
+      "bytes": 29111,
+      "width": 448,
+      "height": 448,
+      "type": "image/jpeg"
+    },
+    {
+      "name": "news-ancara-messi-f1tenth-meets-rocket-league-8.jpg",
+      "bytes": 79604,
+      "width": 969,
+      "height": 360,
+      "type": "image/jpeg"
+    }
+  ],
+  "consent": {
+    "rights": true,
+    "at": "2026-12-16T20:55:13.338Z"
+  }
+}
